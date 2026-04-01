@@ -1,0 +1,83 @@
+import { useState } from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+const questions = [
+  {
+    q: "연인이 연락이 없을 때 나는?",
+    a: [
+      { text: "먼저 연락한다", type: "A" },
+      { text: "기다린다", type: "B" },
+      { text: "나도 내 할 일 한다", type: "C" },
+    ],
+  },
+  {
+    q: "데이트 스타일은?",
+    a: [
+      { text: "계획 세우는게 좋다", type: "A" },
+      { text: "그때그때 즉흥", type: "B" },
+      { text: "집 데이트가 편함", type: "C" },
+    ],
+  },
+  {
+    q: "싸우면 나는?",
+    a: [
+      { text: "바로 푼다", type: "A" },
+      { text: "시간을 가진다", type: "B" },
+      { text: "먼저 사과한다", type: "C" },
+    ],
+  },
+  {
+    q: "연애할 때 나는",
+    a: [
+      { text: "표현 많이 한다", type: "A" },
+      { text: "표현은 서툴다", type: "B" },
+      { text: "행동으로 보여준다", type: "C" },
+    ],
+  },
+  {
+    q: "기념일은",
+    a: [
+      { text: "무조건 챙긴다", type: "A" },
+      { text: "적당히 챙긴다", type: "B" },
+      { text: "별로 중요하지 않다", type: "C" },
+    ],
+  },
+  {
+    q: "연애에서 중요한 것은",
+    a: [
+      { text: "사랑", type: "A" },
+      { text: "편안함", type: "B" },
+      { text: "신뢰", type: "C" },
+    ],
+  },
+  {
+    q: "질투는",
+    a: [
+      { text: "많은 편", type: "A" },
+      { text: "보통", type: "B" },
+      { text: "거의 없음", type: "C" },
+    ],
+  },
+  {
+    q: "연락 스타일은",
+    a: [
+      { text: "자주 연락", type: "A" },
+      { text: "하루 몇 번", type: "B" },
+      { text: "필요할 때만", type: "C" },
+    ],
+  },
+  {
+    q: "좋아하는 표현은",
+    a: [
+      { text: "말로 표현", type: "A" },
+      { text: "선물", type: "B" },
+      { text: "행동", type: "C" },
+    ],
+  },
+  {
+    q: "연애 속도는",
+    a: [
+      { text: "빠른 편", type: "A" },
+      { text: "보통", type: "B" },
+      { text: "천천히", type: "C" },
